@@ -1,0 +1,415 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/kuka/youbot/protos/Youbot.proto"
+
+WorldInfo {
+  basicTimeStep 16
+  contactProperties [
+    ContactProperties {
+      material1 "InteriorWheelMat"
+      coulombFriction [
+        0, 2, 0
+      ]
+      frictionRotation -0.785398 0
+      bounce 0
+      forceDependentSlip [
+        10, 0
+      ]
+    }
+    ContactProperties {
+      material1 "ExteriorWheelMat"
+      coulombFriction [
+        0, 2, 0
+      ]
+      frictionRotation 0.785398 0
+      bounce 0
+      forceDependentSlip [
+        10, 0
+      ]
+    }
+  ]
+}
+Viewpoint {
+  orientation -0.5589986712079824 -0.5743201106571035 0.5980609467959953 4.243555721368845
+  position -0.5074363634552627 1.1115119192778293 14.437939164957918
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 8 5
+  floorAppearance PBRAppearance {
+    roughness 1
+    metalness 0
+  }
+}
+Solid {
+  translation 3 -0.9 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 1 0
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.4 0.4 0.002
+      }
+    }
+  ]
+  name "zone_yellow"
+}
+Solid {
+  translation 3 -0.3 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0 0
+        metalness 0
+      }
+      geometry Box {
+        size 0.4 0.4 0.002
+      }
+    }
+  ]
+  name "zone_red"
+}
+Solid {
+  translation 3 0.3 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.4 0.4 0.002
+      }
+    }
+  ]
+  name "zone_blue"
+}
+Solid {
+  translation 3 0.9 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 1 0
+        metalness 0
+      }
+      geometry Box {
+        size 0.4 0.4 0.002
+      }
+    }
+  ]
+  name "zone_green"
+}
+Solid {
+  translation -3.2 -1.6 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 1 0
+        metalness 0
+      }
+      geometry Box {
+        size 0.12 0.12 0.002
+      }
+    }
+  ]
+  name "patch_1"
+}
+Solid {
+  translation -3.2 -1.4 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 1 0
+        metalness 0
+      }
+      geometry Box {
+        size 0.12 0.12 0.002
+      }
+    }
+  ]
+  name "patch_2"
+}
+Solid {
+  translation -3.2 -1.2 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0 0
+        metalness 0
+      }
+      geometry Box {
+        size 0.12 0.12 0.002
+      }
+    }
+  ]
+  name "patch_3"
+}
+Solid {
+  translation -3.2 -1 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.12 0.12 0.002
+      }
+    }
+  ]
+  name "patch_4"
+}
+Solid {
+  translation -3.2 -0.8 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.12 0.12 0.002
+      }
+    }
+  ]
+  name "patch_5"
+}
+Solid {
+  translation -3.2 -0.6 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 1 0
+        metalness 0
+      }
+      geometry Box {
+        size 0.12 0.12 0.002
+      }
+    }
+  ]
+  name "patch_6"
+}
+Solid {
+  translation -3.2 -0.4 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 1 0
+        metalness 0
+      }
+      geometry Box {
+        size 0.12 0.12 0.002
+      }
+    }
+  ]
+  name "patch_7"
+}
+Solid {
+  translation -3.2 -0.2 0.002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0 0
+        metalness 0
+      }
+      geometry Box {
+        size 0.12 0.12 0.002
+      }
+    }
+  ]
+  name "patch_8"
+}
+Youbot {
+  hidden position_0_0 1.6429982024384634e-09
+  hidden position_0_1 1.7076591165592786e-09
+  hidden position_0_2 -1.7910624094952254e-09
+  hidden position_0_3 -1.7743528720266491e-09
+  hidden position_2_0 -1.961203335357662e-06
+  hidden rotation_3 0 0 -1 1.961300776454634e-06
+  hidden position_3_0 1.5700026287674196
+  hidden rotation_4 0 -1 0 1.5700026287674196
+  hidden position_4_0 -2.6350014784503117
+  hidden rotation_5 0 1 0 2.6350014784503117
+  hidden position_5_0 1.7800004222097527
+  hidden rotation_6 0 -0.9999999999999999 0 1.7800004222097527
+  hidden position_6_0 -1.8588135741536502e-07
+  hidden rotation_7 0 0 -0.9999999999999999 1.8611544365878105e-07
+  hidden position_7_0 2.3258070595694748e-11
+  hidden position_7_1 -2.324193858900923e-11
+  hidden translation_8 0 2.3258070595694748e-11 0.09
+  hidden translation_9 0 2.324193858900923e-11 0.09
+  translation -3.6 -1.8 0.103
+  rotation -0.025602915736765687 0.9996721915544441 1.1769056004283e-05 0.0031884129765937927
+  name "youBot1"
+  controller "<extern>"
+  bodySlot [
+    Camera {
+      translation 0.4 0 0.1
+      rotation 0 1 0 1.5708
+      width 128
+      height 128
+    }
+  ]
+}
+Youbot {
+  hidden position_0_0 1.7169106064896015e-09
+  hidden position_0_1 -1.6615993580698917e-09
+  hidden position_0_2 -1.7709895772100026e-09
+  hidden position_0_3 -1.762576751218603e-09
+  hidden position_1_0 -1.961186106846924e-06
+  hidden rotation_2 0 0 -1 1.9610743375256967e-06
+  hidden position_2_0 1.5700026288355133
+  hidden rotation_3 0 -1 0 1.5700026288355131
+  hidden position_3_0 -2.6350014784503073
+  hidden rotation_4 0 1 0 2.6350014784503073
+  hidden position_4_0 1.7800004222097514
+  hidden rotation_5 0 -1 0 1.7800004222097514
+  hidden position_5_0 1.8587971043550845e-07
+  hidden rotation_6 0 0 1 1.8611544365878105e-07
+  hidden position_6_0 2.3254115635981463e-11
+  hidden position_6_1 -2.3241648618973007e-11
+  hidden translation_7 0 2.3254115635981463e-11 0.09
+  hidden translation_8 0 2.3241648618973007e-11 0.09
+  translation -5.41993712375316e-06 -2.4425732103795217e-07 0.19887539205797172
+  rotation -0.02560324244346602 0.9996721608511486 0.00021164965496421514 0.0031884118500168993
+  name "youBot2"
+  controller "<extern>"
+}
+Solid {
+  translation 0 0 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.25 0.25 0.25
+        metalness 0
+      }
+      geometry Box {
+        size 2 2 0.1
+      }
+    }
+  ]
+  name "platform"
+  boundingObject Box {
+    size 2 2 0.1
+  }
+}
+Solid {
+  translation 0 0 0.001
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 0
+        metalness 0
+      }
+      geometry Box {
+        size 0.05 5 0.002
+      }
+    }
+  ]
+  name "center_line"
+}
+Solid {
+  translation -3.2 1.2 0.024980380000019016
+  rotation 0.5106522772385862 0.5106522772385952 -0.6917141776066782 1.2522972885623685e-16
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 1 0
+        metalness 0
+      }
+      geometry Box {
+        size 0.05 0.05 0.05
+      }
+    }
+  ]
+  name "cube_yellow"
+  boundingObject Box {
+    size 0.05 0.05 0.05
+  }
+  physics Physics {
+    mass 0.05
+  }
+  linearVelocity -7.879970143304906e-17 -5.074687657409865e-17 -1.486100131842137e-13
+  angularVelocity 1.3322676295501867e-15 -1.998401444325282e-15 -2.319832625462051e-16
+}
+Solid {
+  translation -3.2 1.4 0.024980380000019016
+  rotation 0.5106522772385862 0.5106522772385952 -0.6917141776066782 1.2522972885623685e-16
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0 0
+        metalness 0
+      }
+      geometry Box {
+        size 0.05 0.05 0.05
+      }
+    }
+  ]
+  name "cube_red"
+  boundingObject Box {
+    size 0.05 0.05 0.05
+  }
+  physics Physics {
+    mass 0.05
+  }
+  linearVelocity -7.879970143304906e-17 -5.074687657409865e-17 -1.486100131842137e-13
+  angularVelocity 1.3322676295501867e-15 -1.998401444325282e-15 -2.319832625462051e-16
+}
+Solid {
+  translation -3.2 1.6 0.024980380000019016
+  rotation 0.5106522772385862 0.5106522772385952 -0.6917141776066782 1.2522972885623685e-16
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 0 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.05 0.05 0.05
+      }
+    }
+  ]
+  name "cube_blue"
+  boundingObject Box {
+    size 0.05 0.05 0.05
+  }
+  physics Physics {
+    mass 0.05
+  }
+  linearVelocity -7.879970143304906e-17 -5.074687657409865e-17 -1.486100131842137e-13
+  angularVelocity 1.3322676295501867e-15 -1.998401444325282e-15 -2.319832625462051e-16
+}
+Solid {
+  translation -3.2 1.8 0.024980380000019016
+  rotation 0.5106522772385862 0.5106522772385952 -0.6917141776066782 1.2522972885623685e-16
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0 1 0
+        metalness 0
+      }
+      geometry Box {
+        size 0.05 0.05 0.05
+      }
+    }
+  ]
+  name "cube_green"
+  boundingObject Box {
+    size 0.05 0.05 0.05
+  }
+  physics Physics {
+    mass 0.05
+  }
+  linearVelocity -7.879970143304906e-17 -5.074687657409865e-17 -1.486100131842137e-13
+  angularVelocity 1.3322676295501867e-15 -1.998401444325282e-15 -2.319832625462051e-16
+}

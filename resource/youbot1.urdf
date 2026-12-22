@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+<robot name="youBot1">
+  <webots>
+    <device reference="camera" type="Camera">
+      <ros>
+        <topicName>/youBot1/camera</topicName>
+        <updateRate>10</updateRate>
+        <alwaysOn>true</alwaysOn>
+      </ros>
+    </device>
+    <plugin type="cube_handover.base_driver.BaseDriver"/>
+  </webots>
+</robot>
