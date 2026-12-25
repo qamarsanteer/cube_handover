@@ -8,6 +8,6 @@
         <alwaysOn>true</alwaysOn>
       </ros>
     </device>
-    <plugin type="cube_handover.base_driver.BaseDriver"/>
+    <plugin type="cube_handover.youbot_driver.YoubotDriver"/>
   </webots>
 </robot>

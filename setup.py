@@ -31,6 +31,8 @@ setup(
         'console_scripts': [
             'my_robot_driver = cube_handover.my_robot_driver:main',
             'color_reader = cube_handover.color_reader:main',
+            'matrix_reader = cube_handover.matrix_reader:main',
+            'cube_finder = cube_handover.cube_finder:main',
         ],
     },
 )
